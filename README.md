@@ -1,16 +1,30 @@
-## Hi there 👋
+### Hello I’m Reinelle 💗
+**Welcome to my GitHub space 🌸**
 
-<!--
-**neneng24/neneng24** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm am IT student who loves turning ideas into reality. In my free time you can usually find me watching k-dramas, eating, or sleeping.
 
-Here are some ideas to get you started:
+🌷 A curious soul learning the world of code
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Exploring *system development* with HTML, CSS, PHP, and MySQL
+
+🌱 Still learning, still growing, still trying
+
+✨ I believe small progress is still progress
+
+***“I’m not where I want to be yet, but I’m proud I started.”***
+
+## 🛠 Skills
+- HTML, CSS, JavaScript  
+- PHP & MySQL  
+- GitHub 
+
+## 📫 Contact Me
+ 📧 Email: reinelletrongco@gmail.com  
+
+ 📞 Phone: 09444273636
+
+ 🌐 Github: https://github.com/neneng24
+ 
+ 📸 Instagram: elle_nier
+
+***✨ Always open to learning, collaboration, and new opportunities!***
